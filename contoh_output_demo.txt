@@ -1,0 +1,115 @@
+SISTEM PAKAR DIAGNOSA KERUSAKAN SMARTPHONE
+Metode inferensi: Forward Chaining
+Jumlah gejala      : 50
+Jumlah kerusakan   : 26
+Jumlah aturan      : 40
+
+Pilih mode:
+1. Demo kasus
+2. Input manual
+3. Lihat daftar kerusakan
+Masukkan pilihan [1/2/3]: ================================================================================
+Kasus 1 - Baterai/Charging
+
+FAKTA AWAL
+- G01: Smartphone tidak dapat menyala
+- G02: Baterai tidak dapat mengisi daya
+- G32: Pengisian daya sangat lambat
+- G33: Port charging longgar
+
+PROSES INFERENSI
+1. R01 aktif karena G01, G02 terpenuhi, sehingga menghasilkan K01.
+   Penjelasan: Jika smartphone tidak menyala dan tidak dapat mengisi daya, kemungkinan baterai rusak.
+2. R37 aktif karena G02, G32, G33 terpenuhi, sehingga menghasilkan K04.
+   Penjelasan: Charging gagal/lambat dengan port longgar menguatkan diagnosis kerusakan port charging.
+
+HASIL DIAGNOSA
+- K01: Kerusakan baterai
+  Solusi awal: Periksa kesehatan baterai, uji dengan charger yang sesuai, dan ganti baterai jika sel sudah lemah atau drop.
+- K04: Kerusakan port charging atau charger
+  Solusi awal: Periksa adaptor, kabel, konektor charging, dan lakukan pembersihan pada port sebelum penggantian komponen.
+
+================================================================================
+Kasus 2 - Layar/Touchscreen
+
+FAKTA AWAL
+- G03: Layar tidak merespon sentuhan
+- G09: Touchscreen bergerak sendiri (ghost touch)
+- G06: Layar blank atau gelap
+- G46: LCD retak atau pecah
+
+PROSES INFERENSI
+1. R02 aktif karena G03 terpenuhi, sehingga menghasilkan K02.
+   Penjelasan: Jika layar tidak merespon sentuhan, kemungkinan touchscreen rusak.
+2. R35 aktif karena G03, G09 terpenuhi, sehingga menghasilkan K02.
+   Penjelasan: Touch tidak merespon dan ghost touch menunjukkan digitizer bermasalah.
+3. R36 aktif karena G06, G46 terpenuhi, sehingga menghasilkan K06.
+   Penjelasan: Layar blank disertai LCD retak menunjukkan kerusakan display fisik.
+
+HASIL DIAGNOSA
+- K02: Kerusakan touchscreen
+  Solusi awal: Uji sentuhan di seluruh area layar, restart perangkat, dan ganti digitizer jika masalah tetap muncul.
+- K06: Kerusakan LCD atau panel display
+  Solusi awal: Periksa konektor fleksibel layar dan ganti modul LCD apabila tampilan blank, bergaris, atau rusak fisik.
+
+================================================================================
+Kasus 3 - Sistem/Storage
+
+FAKTA AWAL
+- G04: Smartphone sering restart tiba-tiba
+- G14: Aplikasi sering force close
+- G49: Perangkat sangat lambat
+- G31: Muncul pesan memori penuh
+
+PROSES INFERENSI
+1. R03 aktif karena G04, G14 terpenuhi, sehingga menghasilkan K03.
+   Penjelasan: Restart tiba-tiba dan aplikasi force close mengarah pada masalah sistem operasi.
+2. R39 aktif karena G14, G49, G31 terpenuhi, sehingga menghasilkan K21.
+   Penjelasan: Perangkat lambat, aplikasi force close, dan memori penuh menunjukkan masalah storage.
+
+HASIL DIAGNOSA
+- K03: Masalah sistem operasi
+  Solusi awal: Bersihkan cache, uninstall aplikasi bermasalah, update sistem, atau reinstall firmware bila diperlukan.
+- K21: Penyimpanan internal penuh atau bermasalah
+  Solusi awal: Hapus file tidak penting, pindahkan data, dan bersihkan cache aplikasi untuk membebaskan memori.
+
+================================================================================
+Kasus 4 - Jaringan
+
+FAKTA AWAL
+- G21: Sinyal seluler sering hilang
+- G22: Kartu SIM tidak terbaca
+- G40: Jaringan seluler hanya muncul panggilan darurat
+
+PROSES INFERENSI
+1. R17 aktif karena G21, G40 terpenuhi, sehingga menghasilkan K12.
+   Penjelasan: Sinyal hilang dan hanya panggilan darurat mengarah ke masalah jaringan seluler atau antena.
+2. R40 aktif karena G21, G22 terpenuhi, sehingga menghasilkan K12.
+   Penjelasan: Sinyal hilang dan SIM tidak terbaca menunjukkan gangguan jaringan seluler.
+
+HASIL DIAGNOSA
+- K12: Kerusakan jaringan seluler atau antena
+  Solusi awal: Periksa kartu SIM, mode jaringan, antena, dan jalur RF jika sinyal sering hilang atau hanya panggilan darurat.
+
+================================================================================
+Kasus 5 - Kerusakan Cairan
+
+FAKTA AWAL
+- G34: Smartphone pernah terkena air
+- G02: Baterai tidak dapat mengisi daya
+- G17: Tidak ada suara dari speaker
+
+PROSES INFERENSI
+1. R10 aktif karena G17 terpenuhi, sehingga menghasilkan K09.
+   Penjelasan: Tidak ada suara speaker menunjukkan speaker bermasalah.
+2. R28 aktif karena G34, G02 terpenuhi, sehingga menghasilkan K22.
+   Penjelasan: Riwayat terkena air dan masalah charging menunjukkan indikasi kerusakan akibat cairan.
+3. R29 aktif karena G34, G17 terpenuhi, sehingga menghasilkan K22.
+   Penjelasan: Riwayat terkena air dan speaker bermasalah mengarah ke kerusakan akibat cairan.
+
+HASIL DIAGNOSA
+- K09: Kerusakan speaker
+  Solusi awal: Uji speaker melalui menu pengujian perangkat, bersihkan lubang speaker, dan ganti modul speaker jika suara hilang atau pecah.
+- K22: Indikasi kerusakan akibat cairan
+  Solusi awal: Matikan perangkat, jangan diisi daya, lakukan pengeringan profesional, dan periksa korosi pada konektor serta papan utama.
+

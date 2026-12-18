@@ -1,0 +1,319 @@
+====================================================
+CONTOH INPUT NLP UNTUK TESTING
+====================================================
+
+Berikut adalah contoh-contoh input teks yang dapat digunakan untuk testing fitur NLP:
+
+====================================================
+1. MASALAH BATERAI & PANAS
+====================================================
+
+Input 1:
+HP saya cepat panas dan baterainya cepat habis
+
+Input 2:
+Smartphone saya kepanasan saat digunakan dan baterai boros banget
+
+Input 3:
+Handphone cepat panas dan daya cepat habis, kadang mati sendiri
+
+Gejala yang Diharapkan:
+- G12: Smartphone cepat panas saat digunakan
+- G05: Baterai cepat habis
+- G41: Smartphone mati sendiri saat baterai masih ada (jika disebutkan)
+
+====================================================
+2. MASALAH LAYAR & TOUCHSCREEN
+====================================================
+
+Input 1:
+Layar tidak merespon sentuhan dan kadang berkedip
+
+Input 2:
+Touchscreen tidak respon, layar sering kedip-kedip
+
+Input 3:
+Layar blank hitam dan tidak merespon sentuhan sama sekali
+
+Input 4:
+Layar bergerak sendiri seperti ghost touch dan ada garis-garis
+
+Gejala yang Diharapkan:
+- G03: Layar tidak merespon sentuhan
+- G07: Layar berkedip
+- G06: Layar blank atau gelap
+- G09: Touchscreen bergerak sendiri (ghost touch)
+- G08: Muncul garis pada layar
+
+====================================================
+3. MASALAH CHARGING & PORT
+====================================================
+
+Input 1:
+Charger harus digerakkan agar mengisi dan pengisian sangat lambat
+
+Input 2:
+Port charging longgar dan tidak bisa dicas dengan baik
+
+Input 3:
+Baterai tidak dapat mengisi daya dan indikator charging hilang muncul
+
+Input 4:
+Pengisian daya sangat lambat dan kabel harus digerakkan terus
+
+Gejala yang Diharapkan:
+- G10: Charger harus digerakkan agar mengisi
+- G32: Pengisian daya sangat lambat
+- G33: Port charging longgar
+- G02: Baterai tidak dapat mengisi daya
+- G42: Indikator charging muncul lalu hilang
+
+====================================================
+4. MASALAH SISTEM & PERFORMA
+====================================================
+
+Input 1:
+Aplikasi sering force close dan smartphone sangat lambat
+
+Input 2:
+HP lemot banget, aplikasi sering crash, dan penyimpanan penuh
+
+Input 3:
+Perangkat sangat lambat, sering restart sendiri, dan stuck di logo
+
+Input 4:
+Smartphone sering restart tiba-tiba dan proses booting berhenti di logo
+
+Gejala yang Diharapkan:
+- G14: Aplikasi sering force close
+- G49: Perangkat sangat lambat
+- G15: Penyimpanan internal hampir selalu penuh
+- G04: Smartphone sering restart tiba-tiba
+- G16: Proses booting berhenti di logo
+
+====================================================
+5. MASALAH POWER & MENYALA
+====================================================
+
+Input 1:
+Smartphone tidak dapat menyala dan tidak bisa dicas
+
+Input 2:
+HP tidak hidup sama sekali, tombol power tidak berfungsi
+
+Input 3:
+Tidak bisa nyala, baterai tidak mengisi, dan mati total
+
+Gejala yang Diharapkan:
+- G01: Smartphone tidak dapat menyala
+- G02: Baterai tidak dapat mengisi daya
+- G25: Tombol power tidak berfungsi
+
+====================================================
+6. MASALAH AUDIO (SPEAKER & MIKROFON)
+====================================================
+
+Input 1:
+Tidak ada suara dari speaker dan mikrofon tidak terdengar saat menelepon
+
+Input 2:
+Speaker berbunyi pecah dan suara mikrofon kadang berfungsi kadang tidak
+
+Input 3:
+Suara headset tidak keluar dan jack audio longgar
+
+Gejala yang Diharapkan:
+- G17: Tidak ada suara dari speaker
+- G18: Suara mikrofon tidak terdengar saat menelepon
+- G35: Speaker berbunyi pecah
+- G36: Mikrofon kadang berfungsi kadang tidak
+- G44: Suara headset tidak keluar
+- G45: Jack audio longgar
+
+====================================================
+7. MASALAH KAMERA
+====================================================
+
+Input 1:
+Kamera tidak bisa dibuka dan hasil foto buram
+
+Input 2:
+Lensa kamera kotor berembun dan flash tidak menyala
+
+Input 3:
+Kamera error, hasil buram, dan flash kamera mati
+
+Gejala yang Diharapkan:
+- G19: Kamera tidak bisa dibuka
+- G20: Hasil kamera buram
+- G37: Lensa kamera kotor atau berembun
+- G38: Flash kamera tidak menyala
+
+====================================================
+8. MASALAH JARINGAN & KONEKTIVITAS
+====================================================
+
+Input 1:
+Sinyal seluler sering hilang dan kartu SIM tidak terbaca
+
+Input 2:
+Wi-Fi tidak bisa diaktifkan dan Bluetooth tidak berfungsi
+
+Input 3:
+Jaringan hanya muncul panggilan darurat dan tidak bisa kirim SMS
+
+Input 4:
+GPS tidak akurat dan sinyal tidak stabil
+
+Gejala yang Diharapkan:
+- G21: Sinyal seluler sering hilang
+- G22: Kartu SIM tidak terbaca
+- G23: Wi-Fi tidak bisa diaktifkan
+- G24: Bluetooth tidak bisa diaktifkan
+- G40: Jaringan seluler hanya muncul panggilan darurat
+- G50: Tidak bisa menerima atau mengirim SMS
+- G39: GPS tidak akurat
+
+====================================================
+9. MASALAH SENSOR & BIOMETRIK
+====================================================
+
+Input 1:
+Sensor fingerprint tidak berfungsi dan wajah tidak terdeteksi untuk face unlock
+
+Input 2:
+Sidik jari tidak berfungsi dan sensor proximity error saat telepon
+
+Input 3:
+Getaran tidak berfungsi dan fingerprint tidak merespon
+
+Gejala yang Diharapkan:
+- G28: Sensor fingerprint tidak berfungsi
+- G30: Wajah tidak terdeteksi untuk face unlock
+- G29: Sensor proximity tidak berfungsi saat telepon
+- G27: Getaran tidak berfungsi
+
+====================================================
+10. MASALAH KERUSAKAN FISIK
+====================================================
+
+Input 1:
+LCD retak pecah dan layar ada noda hitam
+
+Input 2:
+Smartphone pernah terkena air dan sekarang banyak masalah
+
+Input 3:
+Layar retak, tombol volume tidak berfungsi, dan port charging longgar
+
+Gejala yang Diharapkan:
+- G46: LCD retak atau pecah
+- G47: Layar memiliki noda hitam
+- G34: Smartphone pernah terkena air
+- G26: Tombol volume tidak berfungsi
+- G33: Port charging longgar
+
+====================================================
+11. MASALAH MALWARE & IKLAN
+====================================================
+
+Input 1:
+Muncul iklan pop-up sendiri dan perangkat sangat lambat
+
+Input 2:
+Iklan muncul terus dan aplikasi sering force close
+
+Gejala yang Diharapkan:
+- G48: Muncul iklan/pop-up sendiri
+- G49: Perangkat sangat lambat
+- G14: Aplikasi sering force close
+
+====================================================
+12. KOMBINASI MASALAH KOMPLEKS
+====================================================
+
+Input 1:
+HP saya cepat panas, baterai cepat habis, sering restart sendiri, dan aplikasi force close. Kadang layar juga tidak respon.
+
+Gejala yang Diharapkan:
+- G12: Smartphone cepat panas saat digunakan
+- G05: Baterai cepat habis
+- G04: Smartphone sering restart tiba-tiba
+- G14: Aplikasi sering force close
+- G03: Layar tidak merespon sentuhan
+
+Input 2:
+Smartphone tidak bisa dicas, port charging longgar, pengisian lambat, dan kadang mati sendiri padahal baterai masih ada.
+
+Gejala yang Diharapkan:
+- G02: Baterai tidak dapat mengisi daya
+- G33: Port charging longgar
+- G32: Pengisian daya sangat lambat
+- G41: Smartphone mati sendiri saat baterai masih ada
+
+Input 3:
+Layar retak, touchscreen tidak respon, ada garis-garis, dan kadang berkedip. Smartphone juga pernah terkena air.
+
+Gejala yang Diharapkan:
+- G46: LCD retak atau pecah
+- G03: Layar tidak merespon sentuhan
+- G08: Muncul garis pada layar
+- G07: Layar berkedip
+- G34: Smartphone pernah terkena air
+
+====================================================
+TIPS TESTING:
+====================================================
+
+1. Gunakan bahasa alami dan informal
+   ✅ "HP saya cepat panas banget"
+   ✅ "Baterai boros nih"
+   ✅ "Layar gak respon"
+
+2. Gunakan sinonim dan variasi kata
+   - "cepat panas" = "kepanasan" = "overheat"
+   - "baterai" = "batre" = "batere" = "battery"
+   - "tidak bisa" = "gak bisa" = "nggak bisa"
+
+3. Kombinasikan beberapa gejala dalam satu kalimat
+   ✅ "HP cepat panas dan baterai cepat habis"
+   ✅ "Layar tidak respon dan sering restart sendiri"
+
+4. Gunakan kata penghubung
+   - "dan", "serta", "juga", "kadang", "sering"
+
+5. Coba input yang ambigu untuk test robustness
+   - "HP saya bermasalah"
+   - "Smartphone error"
+   - "Ada yang aneh dengan HP saya"
+
+====================================================
+EXPECTED BEHAVIOR:
+====================================================
+
+✅ Sistem harus mendeteksi minimal 1 gejala dari input
+✅ Phrase detection harus prioritas utama (high confidence)
+✅ Index terms sebagai fallback (medium confidence)
+✅ Stopwords harus dihilangkan dengan benar
+✅ Stemming harus menghasilkan kata dasar
+✅ Lemmatization harus normalisasi sinonim
+✅ Weighting harus menghitung frekuensi dengan benar
+✅ Mapping harus menghasilkan kode gejala yang valid (G01-G50)
+✅ Checkbox gejala harus auto-checked sesuai hasil mapping
+
+====================================================
+DEBUGGING:
+====================================================
+
+Jika gejala tidak terdeteksi:
+1. Cek accordion "Phrase Detection" - apakah ada phrase yang cocok?
+2. Cek accordion "Indexing" - apakah ada term yang relevan?
+3. Cek accordion "Mapping Gejala" - apakah ada hasil mapping?
+4. Tambahkan keyword baru di NLPProcessor.php jika perlu
+
+Jika hasil tidak sesuai:
+1. Cek accordion "Stopword Removal" - apakah kata penting terhapus?
+2. Cek accordion "Lemmatization" - apakah normalisasi benar?
+3. Cek accordion "Weighting" - apakah frekuensi masuk akal?
+
+====================================================
